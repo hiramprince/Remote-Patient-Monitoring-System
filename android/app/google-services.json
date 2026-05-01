@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "816239780240",
+    "project_id": "rpmnurseapp",
+    "storage_bucket": "rpmnurseapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816239780240:android:725d7f89ebcd0305b35315",
+        "android_client_info": {
+          "package_name": "com.example.rpmnurseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQV1q5k0iSCsM-KcpxLMw3PFcY3-dTCPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

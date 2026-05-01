@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"rpmnurseapp","appId":"1:816239780240:android:725d7f89ebcd0305b35315","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"rpmnurseapp","configurations":{"android":"1:816239780240:android:725d7f89ebcd0305b35315","ios":"1:816239780240:ios:749f8dc33348fdf2b35315"}}}}}}
